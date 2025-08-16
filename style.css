@@ -1,0 +1,168 @@
+* {
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+		Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+		sans-serif;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+:root {
+	--primary: rgb(34, 129, 236);
+	--dark-primary: rgb(0, 81, 173);
+}
+
+main {
+	max-width: 1400px;
+	margin: auto;
+	padding: 2rem;
+	padding-bottom: 0;
+}
+
+section + section {
+	margin-top: 5rem;
+}
+
+ul {
+	list-style: none;
+}
+
+.mt-1 {
+	margin-top: 1rem;
+}
+
+.mb-1 {
+	margin-bottom: 1rem;
+}
+
+.section-title {
+	color: gray;
+	text-transform: uppercase;
+	font-family: monospace;
+}
+
+.btn {
+	border: none;
+	outline: none;
+	appearance: none;
+	cursor: pointer;
+	padding: 0.75rem 1.5rem;
+	border-radius: 100px;
+	color: white;
+	background: var(--primary);
+	transition: 0.3s;
+}
+
+.btn-outline {
+	border: 1px solid var(--primary);
+	color: var(--primary);
+	background: transparent;
+}
+
+.btn:hover {
+	opacity: 0.8;
+}
+
+.btn-outline:hover {
+	background: var(--primary);
+	color: white;
+}
+
+/* section 1 - hero section */
+#section-one .section-content .hero-content h1 {
+	font-size: 3rem;
+}
+
+/* section 2 - about section */
+#section-two .section-content .about-content h1 {
+	font-size: 2rem;
+}
+
+#section-two .section-content .about-image div {
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+#section-two .section-content .about-image div:hover img {
+	scale: 1.1;
+	filter: grayscale(0);
+}
+
+#section-two .section-content .about-image img {
+	filter: grayscale(1);
+	transition: 0.3s;
+	object-fit: cover;
+}
+
+/* section 3 - cards */
+#section-three .section-content .card {
+	border-radius: 10px;
+	overflow: hidden;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	padding: 1rem;
+}
+
+#section-three .section-content .card .card-image {
+	height: 150px;
+	background: rgb(248, 248, 248);
+	border-radius: 5px;
+	padding: 1rem;
+	box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.05);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#section-three .section-content .card .card-image img {
+	width: 100px;
+}
+
+/* section 4 - gallery */
+#section-four .section-content img {
+	width: 100%;
+	aspect-ratio: 1;
+	object-fit: cover;
+	box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* section 5 - footer */
+#section-five .section-content {
+	background: var(--dark-primary);
+	box-shadow: 0 0 0 100vmax var(--dark-primary);
+	clip-path: inset(0 -100vmax);
+	padding-block: 2rem;
+	color: white;
+}
+
+#section-five .section-content .left {
+	max-width: 500px;
+}
+
+#section-five .footer-socials {
+	padding-bottom: 2rem;
+	border-bottom: 1px solid #ccc;
+}
+
+#section-five .footer-content {
+	margin-top: 2rem;
+}
+
+#section-five .footer-socials a {
+	width: 30px;
+	height: 30px;
+	display: block;
+}
+
+#section-five .footer-socials a img {
+	object-fit: cover;
+	width: 100%;
+	height: 100%;
+}
+
+#section-five .footer-copyright {
+	padding-top: 2rem;
+	margin-top: 2rem;
+	border-top: 1px solid #ccc;
+	font-weight: 500;
+	font-size: 0.9rem;
+}
